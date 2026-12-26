@@ -1,54 +1,43 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#351923"><meta name="description" content="HIRAVAT by Suhaag Sarees — bridal lehengas, sarees, suits and occasion wear."><title>HIRAVAT | By Suhaag Sarees</title>
-<style>
-:root{--wine:#351923;--gold:#c9a45c;--cream:#fffaf2;--ink:#24191c;--muted:#806f70}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}header{background:linear-gradient(120deg,var(--wine),#24131b);color:#fff;padding:22px 5%;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-bottom:2px solid var(--gold)}.brand{font-size:27px;letter-spacing:5px;color:#f1d69a}.sub{font:11px Arial;letter-spacing:3px;color:#ead9c0;margin-top:5px}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font:13px Arial}.hero{padding:66px 7%;text-align:center;color:#fff;background:linear-gradient(#351923d9,#351923e8),radial-gradient(circle at 50% 10%,#8c5b4a,#351923)}.hero small{color:#e7c77f;letter-spacing:4px;font:12px Arial}.hero h1{font-size:clamp(35px,7vw,66px);font-weight:normal;margin:16px 0}.hero p{font:15px/1.7 Arial;color:#f1e8e2;max-width:620px;margin:0 auto 24px}.btn{display:inline-block;background:var(--gold);color:#2d1b20;text-decoration:none;border:0;padding:12px 20px;border-radius:2px;font:bold 13px Arial;cursor:pointer}.section{padding:38px 5%;max-width:1200px;margin:auto}.heading{text-align:center;margin-bottom:24px}.heading h2{font-size:30px;font-weight:normal;color:var(--wine);margin:0 0 8px}.heading p{font:13px Arial;color:var(--muted)}.filters{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:18px 0}.filters button{background:#fff;border:1px solid #dfd1c3;padding:9px 13px;color:var(--wine);cursor:pointer}.filters button.active{background:var(--wine);color:#fff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}.product{background:#fff;border:1px solid #eee2d7;box-shadow:0 5px 18px #3519230b}.product img{width:100%;height:260px;object-fit:cover;background:#f1e9e0;display:block}.product .info{padding:14px}.product h3{font-size:18px;font-weight:normal;margin:0 0 7px}.product p{font:13px Arial;color:var(--muted);margin:5px 0}.price{color:var(--wine);font:bold 14px Arial}.product .btn{margin-top:10px;width:100%;text-align:center}#loadMore{display:block;margin:24px auto}.empty{text-align:center;padding:25px;color:var(--muted);font:14px Arial}footer{background:var(--wine);color:#f4e8d7;text-align:center;padding:28px 15px;font:13px/1.8 Arial}footer a{color:#e8c77e}.admin-wrap{max-width:520px;margin:35px auto;padding:24px;background:#fff;border:1px solid #eadccd;box-shadow:0 8px 25px #35192310}.admin-wrap h2{color:var(--wine);font-weight:normal;margin-top:0}.field{width:100%;padding:12px;margin:7px 0 13px;border:1px solid #d9c9bb;font:14px Arial}.admin-wrap label{font:12px Arial;color:#5c4b4d}.status{font:13px/1.5 Arial;margin-top:12px;overflow-wrap:anywhere}.hidden{display:none!important}#adminPanel{max-width:900px}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.admin-product{border-top:1px solid #eee;padding:12px 0;font:13px Arial}@media(max-width:600px){header{justify-content:center;text-align:center}.hero{padding:50px 6%}.product img{height:230px}}
-</style>
-</head>
-<body>
-<header><div><div class="brand">HIRAVAT</div><div class="sub">BY SUHAAG SAREES</div></div><nav><a href="#home">HOME</a><a href="#collection">COLLECTION</a><a href="#contact">CONTACT</a><a href="#admin">ADMIN</a></nav></header>
-<section class="hero" id="home"><small>CELEBRATE EVERY BEAUTIFUL MOMENT</small><h1>Elegance That Tells Your Story</h1><p>Discover bridal lehengas, sarees and occasion wear, thoughtfully selected for your special moments.</p><a class="btn" href="#collection">EXPLORE COLLECTION</a></section>
-<section class="section" id="collection"><div class="heading"><h2>The HIRAVAT Collection</h2><p>Find your look for every celebration</p></div><div class="filters" id="filters"><button class="active" data-category="All">All</button><button data-category="Bridal Lehenga">Bridal Lehenga</button><button data-category="Lehenga">Lehenga</button><button data-category="Dresses">Dresses</button><button data-category="Sarees">Sarees</button><button data-category="Suits">Suits</button></div><div class="grid" id="products"><div class="empty">Loading collection...</div></div><button class="btn" id="loadMore" type="button">LOAD MORE</button></section>
-<section class="section" id="contact"><div class="heading"><h2>Visit HIRAVAT</h2><p>By Suhaag Sarees · Shop No. 27–29, Hisar, Haryana</p><a class="btn" href="https://wa.me/919350924208" target="_blank" rel="noopener">CHAT ON WHATSAPP</a></div></section>
-<section id="admin" class="section"><div class="heading"><h2>Admin Access</h2><p>Authorized store management</p></div><div class="admin-wrap" id="loginBox"><h2>Admin Login</h2><label for="adminId">Admin ID</label><input class="field" id="adminId" autocomplete="username" placeholder="HIRAVATADMIN"><label for="adminPassword">Password</label><input class="field" id="adminPassword" type="password" autocomplete="current-password" placeholder="Enter password"><button class="btn" id="loginBtn" type="button">LOGIN</button><div class="status" id="loginStatus" role="status"></div></div>
-<div class="admin-wrap hidden" id="adminPanel"><h2>Product Management</h2><p class="status" id="adminWelcome">Signed in.</p><label>Product name</label><input class="field" id="pName" placeholder="Product name"><label>Category</label><select class="field" id="pCategory"><option>Bridal Lehenga</option><option>Lehenga</option><option>Dresses</option><option>Sarees</option><option>Suits</option><option>Cord Sets</option></select><label>Price (₹)</label><input class="field" id="pPrice" type="number" min="0" placeholder="Price"><label>Image URL</label><input class="field" id="pImage" type="url" placeholder="https://..."><label>Description</label><input class="field" id="pDescription" placeholder="Short description"><div class="admin-actions"><button class="btn" id="saveProduct" type="button">ADD PRODUCT</button><button class="btn" id="logoutBtn" type="button">LOG OUT</button></div><div class="status" id="saveStatus" role="status"></div><h3>Existing products</h3><div id="adminProducts"></div></div></section>
-<footer id="contact"><strong>HIRAVAT | BY SUHAAG SAREES</strong><br>Shop No. 27–29, Hisar, Haryana · WhatsApp: 93509 24208<br><span>© <span id="year"></span> HIRAVAT. All rights reserved.</span></footer>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<script>
-const firebaseConfig={apiKey:"AIzaSyDmygRbfEl-fkJLtFgSk_peGEjisPNLXiA",authDomain:"hiravat.firebaseapp.com",databaseURL:"https://hiravat-default-rtdb.firebaseio.com",projectId:"hiravat",storageBucket:"hiravat.firebasestorage.app",messagingSenderId:"291012475789",appId:"1:291012475789:web:3a56e6ac7f111333addbc4"};
-const ADMIN_ID="HIRAVATADMIN",ADMIN_EMAIL="suhag.wedding@gmail.com",PAGE_SIZE=12;
-let db=null,auth=null,lastDoc=null,currentCategory="All",loading=false,more=true;
-const $=id=>document.getElementById(id);$("year").textContent=new Date().getFullYear();
-function safeText(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function money(v){return v==null||v===""?"Price on request":"₹"+Number(v).toLocaleString("en-IN");}
-function productCard(doc){const p=doc.data()||{},name=safeText(p.name||p.title||"Collection piece"),cat=safeText(p.category||"Fashion"),img=String(p.image||p.imageUrl||""),desc=safeText(p.description||""),wa="https://wa.me/919350924208?text="+encodeURIComponent("Hello HIRAVAT, I am interested in "+(p.name||p.title||"a product")+".");return '<article class="product">'+(img?'<img loading="lazy" src="'+safeText(img)+'" alt="'+name+'">':'<div class="empty">Image coming soon</div>')+'<div class="info"><h3>'+name+'</h3><p>'+cat+'</p><p>'+desc+'</p><div class="price">'+money(p.price)+'</div><a class="btn" href="'+wa+'" target="_blank" rel="noopener">ENQUIRE ON WHATSAPP</a></div></article>';}
-function showProducts(items,append=false){const h=items.map(productCard).join("");if(!append)$("products").innerHTML=h||'<div class="empty">Products will appear here soon.</div>';else $("products").insertAdjacentHTML("beforeend",h);}
-async function loadProducts(reset=true){if(!db||loading)return;loading=true;if(reset){lastDoc=null;more=true;$("products").innerHTML='<div class="empty">Loading collection...</div>';}if(!more){loading=false;return;}try{let q=db.collection("products").orderBy("createdAt","desc").limit(PAGE_SIZE);if(currentCategory!=="All")q=q.where("category","==",currentCategory);if(lastDoc)q=q.startAfter(lastDoc);const s=await q.get();if(!s.empty){lastDoc=s.docs[s.docs.length-1];showProducts(s.docs,!reset);}else if(reset)$("products").innerHTML='<div class="empty">No products added in this category yet.</div>';more=s.size===PAGE_SIZE;$("loadMore").classList.toggle("hidden",!more);}catch(e){$("products").innerHTML='<div class="empty">Could not load products. Check Firestore rules and collection name.</div>';console.error(e);}loading=false;}
-document.querySelectorAll("#filters button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("#filters button").forEach(x=>x.classList.remove("active"));b.classList.add("active");currentCategory=b.dataset.category;loadProducts(true);}));
-$("loadMore").addEventListener("click",()=>loadProducts(false));
-try{firebase.initializeApp(firebaseConfig);auth=firebase.auth();db=firebase.firestore();loadProducts(true);}catch(e){$("products").innerHTML='<div class="empty">Firebase could not initialize.</div>';console.error(e);}
 $("loginBtn").addEventListener("click",async()=>{
- const id=$("adminId").value.trim(),password=$("adminPassword").value,status=$("loginStatus");status.textContent="";
- if(id!==ADMIN_ID){status.textContent="Admin ID incorrect. Use HIRAVATADMIN.";return;}
- if(!password){status.textContent="Please enter your password.";return;}
- const btn=$("loginBtn");btn.disabled=true;btn.textContent="CHECKING...";
- try{
-  const result=await auth.signInWithEmailAndPassword(ADMIN_EMAIL,password),user=result.user;
-  status.textContent="AUTH OK | UID: "+user.uid+" | Project: "+firebaseConfig.projectId+" | Checking admins/"+user.uid+"...";
-  const ref=db.collection("admins").doc(user.uid);let snap;
-  try{snap=await ref.get();}catch(e){status.textContent="AUTH OK, FIRESTORE READ FAILED | "+(e.code||"unknown")+" | Path: "+ref.path+" | "+(e.message||"");await auth.signOut();return;}
-  if(!snap.exists){status.textContent="AUTH OK, DOCUMENT MISSING | Path checked: "+ref.path+" | UID: "+user.uid+" | Project: "+firebaseConfig.projectId;await auth.signOut();return;}
-  const data=snap.data()||{};
-  if(data.active!==true){status.textContent="DOCUMENT FOUND, BUT active IS NOT Boolean true | Type: "+typeof data.active+" | Value: "+String(data.active);await auth.signOut();return;}
-  $("loginBox").classList.add("hidden");$("adminPanel").classList.remove("hidden");$("adminWelcome").textContent="Admin verified. UID: "+user.uid;status.textContent="";loadAdminProducts();
- }catch(e){status.textContent="LOGIN/AUTH ERROR | "+(e.code||"unknown")+" | "+(e.message||"Check Firebase Authentication.");console.error(e);}
- finally{btn.disabled=false;btn.textContent="LOGIN";}
+const id=$("adminId").value.trim(),password=$("adminPassword").value,status=$("loginStatus");
+status.textContent="";
+if(id!==ADMIN_ID){status.textContent="Admin ID incorrect. Use HIRAVATADMIN.";return;}
+if(!password){status.textContent="Please enter your password.";return;}
+const btn=$("loginBtn");
+btn.disabled=true;
+btn.textContent="CHECKING...";
+try{
+const result=await auth.signInWithEmailAndPassword(ADMIN_EMAIL,password),user=result.user;
+status.textContent="AUTH OK | UID: "+user.uid+" | Project: "+firebaseConfig.projectId+" | Checking admins/"+user.uid+"...";
+const ref=db.collection("admins").doc(user.uid);
+let snap;
+try{snap=await ref.get();}
+catch(e){
+status.textContent="AUTH OK, FIRESTORE READ FAILED | "+(e.code||"unknown")+" | Path: "+ref.path+" | "+(e.message||"");
+await auth.signOut();
+return;
+}
+if(!snap.exists){
+status.textContent="AUTH OK, DOCUMENT MISSING | Path checked: "+ref.path+" | UID: "+user.uid+" | Project: "+firebaseConfig.projectId+". Check exact document ID and database.";
+await auth.signOut();
+return;
+}
+const data=snap.data()||{};
+if(data.active!==true){
+status.textContent="DOCUMENT FOUND, BUT active IS NOT Boolean true | Type: "+typeof data.active+" | Value: "+String(data.active);
+await auth.signOut();
+return;
+}
+$("loginBox").classList.add("hidden");
+$("adminPanel").classList.remove("hidden");
+$("adminWelcome").textContent="Admin verified. UID: "+user.uid;
+status.textContent="";
+loadAdminProducts();
+}catch(e){
+status.textContent="LOGIN/AUTH ERROR | "+(e.code||"unknown")+" | "+(e.message||"Check Firebase Authentication.");
+console.error("Admin diagnostic:",e);
+}finally{
+btn.disabled=false;
+btn.textContent="LOGIN";
+}
 });
-async function loadAdminProducts(){try{const s=await db.collection("products").orderBy("createdAt","desc").limit(30).get();$("adminProducts").innerHTML=s.empty?"No products yet.":s.docs.map(d=>{const p=d.data()||{};return '<div class="admin-product"><strong>'+safeText(p.name||p.title||"Product")+'</strong> · '+safeText(p.category||"")+' · '+money(p.price)+'</div>';}).join("");}catch(e){$("adminProducts").textContent="Could not read products: "+(e.code||e.message);}}
-$("saveProduct").addEventListener("click",async()=>{const name=$("pName").value.trim(),category=$("pCategory").value,price=$("pPrice").value,image=$("pImage").value.trim(),description=$("pDescription").value.trim();if(!name){$("saveStatus").textContent="Enter product name.";return;}if(image&&!/^https:\/\//i.test(image)){$("saveStatus").textContent="Use a secure https image URL.";return;}const b=$("saveProduct");b.disabled=true;try{await db.collection("products").add({name,category,price:price?Number(price):null,image,description,createdAt:firebase.firestore.FieldValue.serverTimestamp()});$("saveStatus").textContent="Product added successfully.";["pName","pPrice","pImage","pDescription"].forEach(i=>$(i).value="");await loadAdminProducts();await loadProducts(true);}catch(e){$("saveStatus").textContent="Could not save: "+(e.code||"unknown")+" — "+e.message;}finally{b.disabled=false;}});
-$("logoutBtn").addEventListener("click",async()=>{await auth.signOut();$("adminPanel").classList.add("hidden");$("loginBox").classList.remove("hidden");$("adminPassword").value="";$("loginStatus").textContent="You have been logged out.";});
-auth.onAuthStateChanged(user=>{if(!user){$("adminPanel").classList.add("hidden");$("loginBox").classList.remove("hidden");}});
-</script>
-</body>
-</html>
